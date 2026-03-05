@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This repository contains a single self-contained HTML file: `jica_guide_windows_japanese.html`
+This repository contains a single self-contained HTML file: `index.html`
 
 It is a guide written in French for JICA (Japan International Cooperation Agency) trainees explaining how to configure Japanese language display and translation features on French-language Windows 10/11 systems.
 
