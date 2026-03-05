@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide JICA - Configuration japonais sur Windows français</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c5282;
+            border-bottom: 3px solid #3182ce;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2d3748;
+            background-color: #edf2f7;
+            padding: 10px;
+            border-left: 4px solid #4299e1;
+        }
+        h3 {
+            color: #4a5568;
+        }
+        .flow-box {
+            background-color: #e6fffa;
+            border: 2px solid #38b2ac;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .important {
+            background-color: #fed7d7;
+            border: 2px solid #f56565;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .success {
+            background-color: #c6f6d5;
+            border: 2px solid #48bb78;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        ol, ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+        code {
+            background-color: #f7fafc;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        .step-number {
+            background-color: #4299e1;
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        hr {
+            border: none;
+            height: 2px;
+            background-color: #e2e8f0;
+            margin: 30px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Guide pour les stagiaires JICA : Configuration de l'affichage japonais et de la traduction sur Windows 10/11 français</h1>
+
+        <p>Ce guide explique aux stagiaires JICA utilisant Windows en français comment configurer l'affichage du contenu japonais et la traduction vers le français. Ces paramètres n'affecteront en aucun cas votre travail habituel en français.</p>
+
+        <div class="flow-box">
+            <h3>Processus de configuration</h3>
+            <p><span class="step-number">1</span><strong>Configuration UTF-8</strong> (le plus important - prévention des caractères illisibles)</p>
+            <p><span class="step-number">2</span><strong>Installation du pack de langue japonaise</strong></p>
+            <p><span class="step-number">3</span><strong>Configuration de l'affichage japonais dans le navigateur</strong></p>
+            <p><span class="step-number">4</span><strong>Configuration des fonctions de traduction</strong></p>
+        </div>
+
+        <hr>
+
+        <h2>1. Configuration UTF-8 (À exécuter en premier obligatoirement)</h2>
+        
+        <p>Pour afficher correctement le japonais, configurez d'abord UTF-8.</p>
+        
+        <h3>Procédure de configuration</h3>
+        <ol>
+            <li><strong>Settings</strong> (Paramètres) → <strong>Time & language</strong> (Heure et langue) → <strong>Language & region</strong> (Langue et région)</li>
+            <li>Cliquer sur <strong>Administrative language settings</strong> (Paramètres de langue administratifs)</li>
+            <li>Cliquer sur <strong>Change system locale</strong> (Modifier les paramètres régionaux du système)</li>
+            <li>Cocher <strong>Beta: Use Unicode UTF-8 for worldwide language support</strong></li>
+            <li>Cliquer sur <strong>OK</strong> et <strong>redémarrer obligatoirement</strong></li>
+        </ol>
+
+        <h3>Méthode alternative</h3>
+        <ol>
+            <li><strong>Control Panel</strong> → <strong>Clock and Region</strong> → <strong>Region</strong></li>
+            <li>Onglet <strong>Administrative</strong> → <strong>Change system locale</strong></li>
+            <li>Même procédure que ci-dessus</li>
+        </ol>
+
+        <div class="important">
+            <strong>Important : Ce paramètre n'affecte pas votre environnement français existant</strong>
+        </div>
+
+        <hr>
+
+        <h2>2. Installation du pack de langue japonaise</h2>
+
+        <h3>Pour Windows 11</h3>
+        <ol>
+            <li><strong>Settings</strong> → <strong>Time & language</strong> → <strong>Language & region</strong></li>
+            <li>Cliquer sur <strong>Add a language</strong> (Ajouter une langue)</li>
+            <li>Saisir <strong>Japanese</strong> dans la zone de recherche</li>
+            <li>Sélectionner <strong>日本語 (日本)</strong> et cliquer sur <strong>Next</strong></li>
+            <li>Cocher uniquement <strong>Language pack</strong> (Pack de langue)</li>
+            <li>Cliquer sur <strong>Install</strong></li>
+        </ol>
+
+        <h3>Pour Windows 10</h3>
+        <ol>
+            <li><strong>Settings</strong> → <strong>Time & Language</strong> → <strong>Language</strong></li>
+            <li>Cliquer sur <strong>Add a language</strong></li>
+            <li>Même procédure que ci-dessus</li>
+        </ol>
+
+        <div class="success">
+            <strong>Note : Après ce paramétrage, le français reste la langue par défaut</strong>
+        </div>
+
+        <hr>
+
+        <h2>3. Configuration de l'affichage japonais dans le navigateur</h2>
+
+        <h3>Google Chrome</h3>
+        <ol>
+            <li><strong>Paramètres</strong> → <strong>Paramètres avancés</strong> → <strong>Langues</strong></li>
+            <li><strong>Ajouter des langues</strong> pour ajouter le japonais</li>
+            <li>Configurer l'<strong>encodage</strong> sur détection automatique</li>
+        </ol>
+
+        <h3>Microsoft Edge</h3>
+        <ol>
+            <li><strong>Paramètres</strong> → <strong>Langues</strong></li>
+            <li><strong>Ajouter des langues</strong> pour ajouter le japonais</li>
+        </ol>
+
+        <hr>
+
+        <h2>4. Configuration des fonctions de traduction</h2>
+
+        <h3>Microsoft Translator (Standard Windows)</h3>
+        <ol>
+            <li>Installer <strong>Microsoft Translator</strong> depuis le <strong>Microsoft Store</strong></li>
+            <li>Configurer <strong>japonais ⇔ français</strong> dans l'application</li>
+            <li>Traduction possible par clic droit lors de la sélection de texte</li>
+        </ol>
+
+        <h3>Traduction dans le navigateur</h3>
+        <h4>Google Chrome :</h4>
+        <ul>
+            <li>Sur une page japonaise, cliquer sur l'icône de traduction à droite de la barre d'adresse</li>
+            <li>Sélectionner <strong>Traduire en français</strong></li>
+        </ul>
+
+        <h4>Microsoft Edge :</h4>
+        <ul>
+            <li><strong>Paramètres</strong> → <strong>Langues</strong> → <strong>Traduction</strong> pour activer "Proposer la traduction"</li>
+            <li>Traduction automatique proposée sur les pages japonaises</li>
+        </ul>
+
+        <h3>Utilisation de Google Traduction</h3>
+        <ul>
+            <li><strong>Version web</strong> : translate.google.com avec configuration japonais ⇔ français</li>
+            <li><strong>Extension Chrome</strong> : Traduction instantanée par sélection de texte</li>
+        </ul>
+
+        <hr>
+
+        <h2>5. Vérifications après configuration</h2>
+
+        <h3>Confirmation du bon fonctionnement</h3>
+        <ul>
+            <li>Les sites web japonais s'affichent correctement</li>
+            <li>Les fonctions de traduction fonctionnent</li>
+            <li><strong>Aucune gêne pour le travail habituel en français</strong></li>
+        </ul>
+
+        <h3>Dépannage</h3>
+        <h4>En cas de caractères illisibles en japonais :</h4>
+        <ol>
+            <li>Revérifier la configuration UTF-8</li>
+            <li>Redémarrer le système</li>
+            <li>Vérifier la configuration d'encodage du navigateur</li>
+        </ol>
+
+        <h4>Si la traduction ne fonctionne pas :</h4>
+        <ol>
+            <li>Vérifier la connexion Internet</li>
+            <li>Revérifier la configuration des langues</li>
+        </ol>
+
+        <hr>
+
+        <h2>Points importants à retenir</h2>
+
+        <div class="success">
+            <p><strong>✅ Aucun impact sur l'environnement français</strong> : Ces paramètres ajoutent uniquement la fonction d'affichage japonais et n'affectent en rien votre environnement français existant</p>
+        </div>
+
+        <div class="important">
+            <p><strong>✅ Configuration UTF-8 obligatoire</strong> : Pour éviter les caractères illisibles, effectuez obligatoirement la configuration UTF-8 en premier</p>
+        </div>
+
+        <div class="success">
+            <p><strong>✅ Redémarrage nécessaire</strong> : Redémarrez obligatoirement après la configuration UTF-8</p>
+        </div>
+
+        <div class="important">
+            <p><strong>✅ Configuration progressive</strong> : En cas de problème, vérifiez les paramètres un par un</p>
+        </div>
+
+        <p>Grâce à cette configuration, vous pourrez consulter normalement les documents et informations japonais, les traduire en français, tout en continuant votre travail habituel en français.</p>
+    </div>
+</body>
+</html>
